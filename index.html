@@ -4062,7 +4062,7 @@ kbd {
         <div class="memories-grid" id="memories-grid" data-reveal></div>
         <p class="memories-hint" data-reveal>
           <svg viewBox="0 0 24 24" class="icon icon--xs" aria-hidden="true"><use href="#i-camera"></use></svg>
-          These illustrations are placeholders for our real photos. Tap the last card to add your own memories.
+          These illustrations are placeholders for our real photos.
         </p>
       </div>
     </section>
@@ -4436,11 +4436,6 @@ kbd {
             <button class="btn btn--ghost btn--sm" id="dream-more" type="button">Show more dreams</button>
           </div>
 
-          <form class="dream-form" id="dream-form" autocomplete="off">
-            <label class="sr-only" for="dream-input">Add a dream of our own</label>
-            <input id="dream-input" name="dream" type="text" maxlength="90" placeholder="Add a dream that's ours alone…" required>
-            <button class="btn btn--primary btn--sm" type="submit"><svg viewBox="0 0 24 24" class="icon icon--xs" aria-hidden="true"><use href="#i-plus"></use></svg> Add our dream</button>
-          </form>
           <p class="future__hint"><svg viewBox="0 0 24 24" class="icon icon--xs" aria-hidden="true"><use href="#i-heart"></use></svg> Ticked off in our hearts first. We'll get to the rest, one ordinary miracle at a time.</p>
         </div>
       </div>
@@ -100734,7 +100729,6 @@ Bacha to pkka haiiiiiiiiiii ,Shaadiii too aapsee hii hogiiiiiii<3 Muahhhhhhhhhh<
         '<span class="memory-card__cap"><span class="memory-card__when">' + UI.esc(m.when || 'A memory of ours') + '</span><span class="memory-card__title">' + UI.esc(m.title) + '</span><span class="memory-card__more">Replay this memory ' + UI.icon('arrow-right') + '</span></span>' +
         '</button></article>';
     });
-    html += '<button class="memory-card memory-card--add" id="memory-add" type="button"><span class="memory-card__plus" aria-hidden="true">' + UI.icon('plus') + '</span><strong>Add our own memory</strong><small>Upload a photo and write the story only we know.</small></button>';
     grid.innerHTML = html;
   }
 
@@ -102152,7 +102146,7 @@ Bacha to pkka haiiiiiiiiiii ,Shaadiii too aapsee hii hogiiiiiii<3 Muahhhhhhhhhh<
         '<button class="dream__check" type="button" role="checkbox" aria-checked="' + on + '" aria-label="' + (on ? 'Untick ' : 'Tick ') + UI.esc(x.text) + '" data-dream="' + UI.esc(x.id) + '">' + UI.icon('check') + '</button>' +
         '<span class="dream__text">' + UI.esc(x.text) + '</span>' +
         '<span class="dream__meta">' + (x.custom ? '<span class="chip">Ours</span>' : '<span class="chip">' + UI.esc(x.category) + '</span>') + (x.custom ? '<button class="icon-btn icon-btn--sm" type="button" data-dream-del="' + UI.esc(x.id) + '" aria-label="Remove this dream">' + UI.icon('trash') + '</button>' : '') + '</span></li>';
-    }).join('') || '<li class="dream-empty">' + (filter === 'all' ? 'No dreams yet — add the first one below.' : 'No dreams in this pile yet. Why not add one?') + '</li>';
+    }).join('') || '<li class="dream-empty">' + (filter === 'all' ? 'No dreams in this pile yet.' : 'No dreams in this pile yet.') + '</li>';
     var left = items.length - shown;
     var more = document.getElementById('dream-more');
     if (more) { more.hidden = left <= 0; more.textContent = left > 0 ? 'Show ' + Math.min(PAGE, left) + ' more dreams' : ''; }
